@@ -40,3 +40,22 @@ print(type(my_none))
 
 #isinstance() check the value and tell you the type of data
 isinstance('Frank', str)
+
+#use of in to check word in the string
+my_last = 'Nyamandi will be the best'
+print('be' in my_last)
+print(len(my_last))
+
+#concatenation and interpolation
+first_name = 'Frankline'
+second_name = 'Nyamandi'
+full_name = first_name + ' ' + second_name
+print(full_name)
+
+#interpolation
+my_name = 'Nyamandi'
+my_age = 18
+name_age = f'{my_name} is me and am {my_age} years old'
+print(name_age)
+
+#slicing
