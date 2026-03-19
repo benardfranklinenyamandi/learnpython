@@ -36,6 +36,7 @@ print('List:',my_list)
 my_none = None
 print('None:',my_none)
 
+
 print(type(my_none))
 
 #isinstance() check the value and tell you the type of data
